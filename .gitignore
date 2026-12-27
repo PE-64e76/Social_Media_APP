@@ -1,0 +1,16 @@
+node_modules/
+dist/
+
+.env*
+!.env.example
+
+# Firebase service account key
+*firebase-adminsdk*.json
+
+# Front ends are not part of this repository
+ChatAppFE/
+Application_FCM_FE/
+
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+{
+  "name": "profile-picture-lambda",
+  "version": "1.0.0",
+  "description": "Saves the key of a new profile picture on its user after an S3 upload",
+  "main": "index.mjs",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "mongodb": "^7.3.0"
+  }
+}
