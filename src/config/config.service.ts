@@ -7,7 +7,8 @@ config({ path: resolve(`.env.${NODE_ENV}`), quiet: true });
 export const PORT = Number(process.env.PORT || 3000);
 export const DB_URI = process.env.DB_URI as string;
 export const REDIS_URI = process.env.REDIS_URI as string;
-export const ORIGINS = (process.env.ORIGINS ?? "").split(",").map(origin => origin.trim()).filter(Boolean);
+// Accepts a,b and also "a", "b"
+export const ORIGINS = (process.env.ORIGINS ?? "").split(/[\s,"']+/).filter(Boolean);
 
 export const APPLICATION_NAME = process.env.APPLICATION_NAME as string;
 export const APP_EMAIL_PASSWORD = process.env.APP_EMAIL_PASSWORD as string;
